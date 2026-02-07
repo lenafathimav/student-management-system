@@ -1,0 +1,272 @@
+
+/* Consolidated Stylesheet for Student Management System */
+
+/* Base Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 900px;
+    overflow: hidden;
+}
+
+/* Header Styles */
+.header {
+    background: #000000;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.content {
+    padding: 30px;
+}
+
+/* Button Styles */
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.add-button {
+    display: inline-block;
+    background: #000000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 16px;
+   box-shadow: 0 8px 15px rgba(56, 56, 56, 0.3);
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.add-button:hover {
+    background: #9b9b9b;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(56, 56, 56, 0.3);
+}
+
+.edit-button {
+    background: #000000;
+    color: white;
+}
+
+.edit-button:hover {
+    background: white;
+}
+
+.delete-button {
+    background: rgba(255, 0, 0, 0.384);
+    color: white;
+}
+
+.delete-button:hover {
+    background: #e6345a;
+}
+
+/* Student List Styles */
+.student-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.student-item {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.student-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.student-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.student-info span {
+    font-size: 16px;
+    color: #343a40;
+}
+
+.student-info strong {
+    color: #000000;
+    font-weight: 500;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: 500;
+    color: #495057;
+    font-size: 16px;
+}
+
+input {
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #3a86ff;
+    box-shadow: 0 0 0 3px rgba(58, 134, 255, 0.2);
+}
+
+.error-message {
+    color: #ff4d6d;
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #0000007c;
+}
+    
+button.update-btn {
+    background: #000000;
+}
+
+button.update-btn:hover {
+    background: #000000;
+}
+
+.back-link {
+    text-align: center;
+    text-decoration: none;
+    color: #00000075;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #000000;
+    text-decoration: underline;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 50px 0;
+    color: #6c757d;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    .student-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .action-buttons {
+        margin-top: 15px;
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .container {
+        width: 95%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header {
+        padding: 15px;
+    }
+    
+    .content {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    h2 {
+        font-size: 20px;
+    }
+}

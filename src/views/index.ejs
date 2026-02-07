@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Student Management System</h1>
+        </div>
+        <div class="content">
+            <a href="/add" class="add-button">➕ Add New Student</a>
+            
+            <ul class="student-list">
+                <% if (student && student.length > 0) { %>
+                    <% student.forEach(student => { %>
+                        <li class="student-item">
+                            <div class="student-info">
+                                <span><strong>Name:</strong> <%= student.name %></span>
+                                <span><strong>Age:</strong> <%= student.age %></span>
+                                <span><strong>Grade:</strong> <%= student.grade %></span>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="/edit/<%= student._id %>" class="btn edit-button">✏️ Edit</a>
+                                <form action="/delete/<%= student._id %>" method="POST" style="display:inline;">
+                                    <button class="btn delete-button">🗑️ Delete</button>
+                                </form>
+                            </div>
+                        </li>
+                    <% }) %>
+                <% } else { %>
+                    <div class="empty-state">
+                        <p>No students found. Add your first student to get started!</p>
+                    </div>
+                <% } %>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
